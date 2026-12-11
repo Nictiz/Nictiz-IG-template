@@ -2,6 +2,8 @@
 nl:
   FeedbackLink: Vragen en wijzigingsverzoeken
   DifferencesTab: verschillen
+  CompliesWithExplanation: <p>Dit profiel claimt een formele relatie met het gespecificeerde profiel via de <a href="http://hl7.org/fhir/StructureDefinition/structuredefinition-compliesWithProfile">compliesWithProfile-extensie</a>. Dit betekent dat alle specificaties van het gerefereerde profiel ook in dit profiel verwerkt zijn.</p><p>In de onderstaande tabel staan de specificaties die dit profiel nog toevoegt ten opzichte van het gerefereerde profiel. Deze tabel beperkt zich tot kardinaliteiten, terminologiekoppelingen en toegevoegde extensies. Verschillen in metadata, zoals comment- en definition-teksten of in obligations, worden hier niet getoond om de tabel overzichtelijk te houden.</p>
 en:
   FeedbackLink: Questions and change requests
   DifferencesTab: differences
+  CompliesWithExplanation: <p>This profile claims a formal relation to the specified profile using the <a href="http://hl7.org/fhir/StructureDefinition/structuredefinition-compliesWithProfile">compliesWithProfile</a> extension. This means that all specifications from the referenced profile are present in this profile as well.</p><p>The table below lists the specifications that this profile adds in regard to the referenced profile. This table is limited to cardinality, terminology bindings and extensions introduced. Differences in metadata like comments and definition texts or obligations are not shown here to keep this overview concise.</p>

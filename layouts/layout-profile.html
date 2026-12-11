@@ -203,6 +203,7 @@
         {% assign target-name = path | replace: mapping-table-path-start | replace: mapping-table-path-end %}
     <a name="tabs-diff-{{ target-name }}"> </a>
     <div id="tabs-diff-{{ target-name }}">
+      {{ site.data.stringsNictiz['{{[lang]}}']['CompliesWithExplanation']}}
       {% include_relative {{ path }} %}
     </div>
     {% endif %}
